@@ -1,0 +1,9 @@
+# cliamp theme - Loftmas
+# Installed by THPM to ~/.config/cliamp/themes/omarchy.toml
+# thpm:cliamp-use-native
+accent = "#c7aa82"     # candle gold: active item and focus
+bright_fg = "#dfe9f1"  # bright snow: primary text and time
+fg = "#99a2aa"         # muted grey: secondary text
+green = "#8fc9cf"      # frost cyan: playing indicator and spectrum lows
+yellow = "#f1d2a3"     # candle yellow: spectrum mids and warnings
+red = "#e68e78"         # warm red: spectrum peaks and errors
