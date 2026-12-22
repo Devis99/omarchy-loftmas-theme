@@ -20,4 +20,4 @@ Every loop and opening was animated by our own code from the finished picture; n
 | `03-kitchen` | Paper door 23 opens. The oven glows on the floor, a pot steams, flour hangs in the air, snow falls outside. | 16 s loop, 5 s opening |
 | `04-attic` | Paper door 24 opens. Eleven candles burn, dinner steams, dust floats in the light. | 16 s loop, 6.5 s opening |
 
-The parcel shelf on the palette picture was drawn with Codex and colored by our own code.
+The biscuit tray on the palette picture was drawn with Codex, then iced and lettered by our own code.

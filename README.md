@@ -8,7 +8,7 @@ Look at an old apartment house on a December night and it already is an advent c
 
 The colors come from the same building: cocoa brown walls, text the color of fresh snow, candle gold around the window in use, and soft accents taken from ribbons, fir branches, and frosted glass.
 
-![A wooden advent shelf with 24 wrapped parcels, one for each color of the palette](palette.png)
+![A baking tray with 24 iced gingerbread biscuits, one for each color of the palette, and cat paw prints in the flour](palette.png)
 
 ## Install
 
@@ -57,7 +57,7 @@ omarchy theme install https://github.com/Devis99/omarchy-loftmas-theme
 
 ## Credits
 
-The wallpapers were generated with Midjourney from our own prompts, then cleaned and animated by our own code. The parcel shelf was drawn with Codex. The Discord theme uses Midnight by Refact0r. Released under the MIT License.
+The wallpapers were generated with Midjourney from our own prompts, then cleaned and animated by our own code. The biscuit tray was drawn with Codex. The Discord theme uses Midnight by Refact0r. Released under the MIT License.
 
 ---
 
