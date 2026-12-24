@@ -1,5 +1,7 @@
 <h1 align="center">Loftmas</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/loftmas"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>One snowy apartment house. Twenty-four little doors. Three of them are open.</b><br>A dark, warm Christmas theme for Omarchy that opens like an advent calendar.</p>
 
 ![Loftmas desktop: an advent calendar in the terminal, Neovim, and cava beside the snowy house](preview.png)
