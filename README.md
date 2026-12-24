@@ -6,6 +6,8 @@
 
 Look at an old apartment house on a December night and it already is an advent calendar: rows of small lit windows, each with something different behind it. Somebody dances, somebody bakes, somebody waters a plant. Loftmas starts in the snow outside, then opens doors 22, 23, and 24. Behind the last one, up in the loft, Christmas dinner is on the table.
 
+<p align="center"><img src="preview-live.gif" alt="The snowy house lights up. Doors 22, 23 and 24 open to reveal the cat by the Christmas tree, the kitchen and the candlelit loft." width="100%"></p>
+
 The colors come from the same building: cocoa brown walls, text the color of fresh snow, candle gold around the window in use, and soft accents taken from ribbons, fir branches, and frosted glass.
 
 ![A baking tray with 24 iced gingerbread biscuits, one for each color of the palette, and cat paw prints in the flour](palette.png)
