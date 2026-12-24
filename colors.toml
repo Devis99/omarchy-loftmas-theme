@@ -3,7 +3,6 @@ mode = "dark"
 
 
 accent               = "#c7aa82"
-cursor               = "#d2dbe3"
 selection            = "#5e5243"
 muted                = "#99a2aa"
 background           = "#3f2b2d"
